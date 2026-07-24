@@ -1,6 +1,5 @@
 {
-  "versao_mais_recente": "1.7.0",
-  "obrigatoria": false,
-  "changelog": "• Lançamento oficial da v1.7.0\n• Limitador de velocidade\n• Suporte a formatos 4K, MKV e MP3/M4A\n• Verificação de espaço em disco",
-  "url_download": "https://github.com/fernandofl8625/youtube-downloader/releases"
+    "versao_mais_recente": "1.7.1",
+    "url_download": "https://github.com/fernandofl8625/youtube-downloader/releases/tag/v1.7.1",
+    "changelog": "Correção no indicador de status durante a multiplexação/conversão (Muxing) do FFmpeg."
 }
